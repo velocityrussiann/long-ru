@@ -30115,7 +30115,399 @@
       "transliteration": "Ya vybirayu MIR dlya nas oboikh.",
       "category": "Forgiveness",
       "generated_at": "2026-11-27T23:45:23.410887"
+    },
+    {
+      "english": "I slow down and stay steady.",
+      "russian": "Я замедляюсь и держу темп.",
+      "transliteration": "Ya ZAMEdlyayus' i DERZhu temp.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Mistakes happen, I keep moving.",
+      "russian": "Ошибки случаются, я иду дальше.",
+      "transliteration": "Oshibki SLuchayutsya, ya IDU dalshe.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Today I choose consistency over motivation.",
+      "russian": "Сегодня я выбираю постоянство вместо вдохновения.",
+      "transliteration": "Segodnya ya vybirayu postoyanstvo vmesto vdokhnoveniya.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "I stick with it, even messy.",
+      "russian": "Я продолжаю, даже когда все выходит криво.",
+      "transliteration": "Ya prodolzhayu, dazhe kogda vse vyhodit KRIVO.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "I practice again, no drama.",
+      "russian": "Я тренируюсь снова, без лишней драмы.",
+      "transliteration": "Ya treniruyus' SNOVA, bez lishney DRamy.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Small win, then I build.",
+      "russian": "Небольшая победа, и я наращиваю дальше.",
+      "transliteration": "NEbol'shaya pobeda, i ya narashchivayu dalshe.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "I don’t wait for perfect timing.",
+      "russian": "Я не жду идеального момента, я начинаю.",
+      "transliteration": "Ya ne zhdu ideal'nogo MOMenta, ya nachinayu.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "I agree, just not yet.",
+      "russian": "Я согласен, но пока не сейчас.",
+      "transliteration": "Ya soglasen, no poka ne сейchas.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Good point, I still differ.",
+      "russian": "Ты прав, но я не согласен.",
+      "transliteration": "Ty prav, no ya ne soglasen.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "I hear you, and I’m unsure.",
+      "russian": "Я тебя слышу, но я сомневаюсь.",
+      "transliteration": "Ya tebya slyshu, no ya somnevayus'.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "I’m not buying that idea.",
+      "russian": "Я не верю этой идее.",
+      "transliteration": "Ya ne veryu etoy ideye.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Let’s go with your suggestion.",
+      "russian": "Давай сделаем так, как ты предложил.",
+      "transliteration": "Day vay sdelayem tak, kak ty predlozhil.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "I think we should change course.",
+      "russian": "Я думаю, нам нужно сменить направление.",
+      "transliteration": "Ya dumayu, nam nuzhno smenit napravleniye.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "That sounds tempting, but no.",
+      "russian": "Звучит заманчиво, но нет.",
+      "transliteration": "Zuchit zamanчиво, no net.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Bro, don t start with me",
+      "russian": "Бро, не заводи меня, ладно?",
+      "transliteration": "Bro, ne zavodi menya, ladno?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "That s kinda sus to me",
+      "russian": "Мне это как-то подозрительно.",
+      "transliteration": "Mne eto kak-to podozritel'no.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Okay, spill the tea right now",
+      "russian": "Ладно, давай, расскажи все прямо сейчас.",
+      "transliteration": "Ladno, davay, rasskazhi vse pryamо сейchas",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "I m cool, but don t push it",
+      "russian": "Я спокоен, но ты не перегибай.",
+      "transliteration": "Ya spokoyen, no ty ne peregibay.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "That went way too far",
+      "russian": "Это уже перебор.",
+      "transliteration": "Eto uzhe perebor.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "No need to flex on me",
+      "russian": "Не надо тут понтоваться.",
+      "transliteration": "Ne nado tut pontovat'sya.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "I m running late, sorry",
+      "russian": "Я опаздываю, извини.",
+      "transliteration": "Ya opazdyvayu, izvini.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "I can handle this, one step.",
+      "russian": "Я справлюсь, делаю один шаг.",
+      "transliteration": "Ya SPRAvlyus', delayu ODIN shag.",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Start before you feel ready.",
+      "russian": "Начни раньше, чем почувствуешь готовность.",
+      "transliteration": "Nachni RAN'SHE, chem pochuvstvuesh' gotovnost'.",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Make mistakes on purpose, learn fast.",
+      "russian": "Делай ошибки намеренно, так быстрее учишься.",
+      "transliteration": "Delay oshibki namerenno, tak bystree uchish'sya.",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Use today’s trip as practice.",
+      "russian": "Преврати обычную поездку в практику.",
+      "transliteration": "Prevratí obych-nuyu POezdku v PRAK-tiku.",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Ask one question, then smile.",
+      "russian": "Задай один вопрос, улыбнись и слушай ответ.",
+      "transliteration": "Zaday ODIN vopros, uLYBnis' i SLUSHay otvet.",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Choose Russian for one small moment.",
+      "russian": "Выбери русский хотя бы на минуту.",
+      "transliteration": "Vyberi RUS-skiy hotya by na MI-nutu.",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Reward progress, even if it’s tiny.",
+      "russian": "Хвали себя за прогресс, пусть он небольшой.",
+      "transliteration": "Khvali sebya za PROgress, pust' on NEbol'shoy.",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "I think I need antibiotics",
+      "russian": "Похоже, мне нужны антибиотики.",
+      "transliteration": "Pokhazhe, mne nuzhny antibiotiki.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Can you explain the diagnosis?",
+      "russian": "Можете объяснить диагноз, пожалуйста?",
+      "transliteration": "Mozhete obyasnit diagnoz, pozhaluysta?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "My throat hurts, what should I do?",
+      "russian": "У меня болит горло, что посоветуете?",
+      "transliteration": "U menya bolit gorlo, chto posovetuete?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Do I need a checkup first?",
+      "russian": "Мне сначала нужен осмотр?",
+      "transliteration": "Mne snachala nuzhen osmotr?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Is this safe for my age?",
+      "russian": "Это безопасно для моего возраста?",
+      "transliteration": "Eto bezopasno dlya moego vozrasta?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "What should I do if I miss a dose?",
+      "russian": "Если я пропущу дозу, что делать?",
+      "transliteration": "Esli ya propushchu dozu, chto delat?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "How long is the course, exactly?",
+      "russian": "Сколько дней длится курс, точно?",
+      "transliteration": "Skolko dney dlitsya kurs, tochno?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Real wisdom is noticing patterns",
+      "russian": "Истинная мудрость в том, чтобы замечать закономерности.",
+      "transliteration": "IstinNaya mudrost' v tom, chtoby zamEchat' zakonOmernosti.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Choose long-term peace over instant comfort",
+      "russian": "Выбирай спокойствие надолго, а не мгновенное удобство.",
+      "transliteration": "VybirAy spokOytsvIe nadOlgo, a ne mgnoveNnoe udObstvo.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Ask, what would calm this?",
+      "russian": "Спроси себя, что сейчас успокоит ситуацию.",
+      "transliteration": "SProsi sebya, chto seychAs uspOkOit sitUatsiyu.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Let your ego take a walk",
+      "russian": "Дай эго пройти мимо, не рули им.",
+      "transliteration": "Dai eGO proiti mimo, ne Ruli im.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Don’t chase control, chase clarity",
+      "russian": "Не гонись за контролем, гонись за ясностью.",
+      "transliteration": "Ne gonIis' za kontrolEm, gonIis' za yasnOst'yu.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "If it hurts, slow down",
+      "russian": "Если больно, замедлись, не дави на себя.",
+      "transliteration": "Esli bol'no, zamEdliss', ne davI na sebya.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Wise people ask good questions",
+      "russian": "Мудрые люди задают хорошие вопросы, без спешки.",
+      "transliteration": "Mudrye lyudi zadAyut khorOshie voprosy, bez spEshki.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "How late does this run?",
+      "russian": "До скольки ходит этот транспорт?",
+      "transliteration": "Do SKOLKI hodit etot transport?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Is the station name in English?",
+      "russian": "Название станции есть на английском?",
+      "transliteration": "Nazvanie stancii est na ANGLIISKOM?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Do I need cash, or cards?",
+      "russian": "Наличные нужны, или можно картой?",
+      "transliteration": "Nalichnye nuzhny, ili mozhno KARTOI?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Which entrance is for exits?",
+      "russian": "Какой вход ведёт к выходам?",
+      "transliteration": "Kakoi vkhod vediot k vykhodam?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Is there a driver for help?",
+      "russian": "Можно спросить у водителя?",
+      "transliteration": "MOzhno sprosit u VODitelya?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Does this bus go past the museum?",
+      "russian": "Этот автобус едет мимо музея?",
+      "transliteration": "Etot avtobus edet mimo MUZEYa?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "I have a monthly pass, OK?",
+      "russian": "У меня месячный абонемент, подходит?",
+      "transliteration": "U menya MESYACHNYI abonement, podkhodit?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Let’s check what we both want.",
+      "russian": "Давай проверим, чего мы оба хотим.",
+      "transliteration": "Davaй proverim, chego my oba hotim.",
+      "category": "Making Plans",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "What’s the main priority, right now?",
+      "russian": "Какая главная приоритетность сейчас?",
+      "transliteration": "Kakaya glavnaya prioritetnost сейchas.",
+      "category": "Making Plans",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Can we set a realistic scope?",
+      "russian": "Давай зададим реалистичный объем работ.",
+      "transliteration": "Davai zadadim realistichnyy ob’em rabot.",
+      "category": "Making Plans",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "I’ll draft a quick checklist for us.",
+      "russian": "Я составлю для нас короткий чек-лист.",
+      "transliteration": "Ya sostavlyu dlya nas korotkiy chek-list.",
+      "category": "Making Plans",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Let’s agree who owns each step.",
+      "russian": "Давай договоримся, кто отвечает за каждый шаг.",
+      "transliteration": "Davai dogovorimsya, kto otvechaet za kazhdyy shag.",
+      "category": "Making Plans",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Before we decide, what’s the risk?",
+      "russian": "Прежде чем решать, какие есть риски?",
+      "transliteration": "Prezhde chem reshat, kakie yest riski?",
+      "category": "Making Plans",
+      "generated_at": "2026-11-28T22:17:00.667170"
+    },
+    {
+      "english": "Can we plan around your schedule?",
+      "russian": "Давай подстроим план под твой график.",
+      "transliteration": "Davai podstroim plan pod tvoy grafик.",
+      "category": "Making Plans",
+      "generated_at": "2026-11-28T22:17:00.667170"
     }
   ],
-  "last_updated": "2026-11-27T23:45:23.410887"
+  "last_updated": "2026-11-28T22:17:00.667170"
 }
