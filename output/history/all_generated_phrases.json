@@ -33251,7 +33251,399 @@
       "transliteration": "Ya vybirayu uverenost vmesto ugodnichestva lyudyam.",
       "category": "Confidence",
       "generated_at": "2026-12-08T04:39:19.341107"
+    },
+    {
+      "english": "Can I pay with my phone",
+      "russian": "Можно оплатить телефоном, пожалуйста?",
+      "transliteration": "Mozhno oplatit telefonоm, pozhaluysta?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Where can I deposit cash today",
+      "russian": "Где сегодня можно внести наличные?",
+      "transliteration": "Gde segodnya mozhno v-nesti nalichnye?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "How fast will the transfer arrive",
+      "russian": "Как быстро дойдёт перевод?",
+      "transliteration": "Kak bystro doydyot perevod?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Is my card contactless",
+      "russian": "Моя карта бесконтактная?",
+      "transliteration": "Moya karta beskontaktnaya?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "My card was declined, why",
+      "russian": "Карту отклонили, в чём причина?",
+      "transliteration": "Kartu otklonili, v chyom prichina?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "What does minimum payment mean",
+      "russian": "Что означает минимальный платёж?",
+      "transliteration": "Chto oznachaet minimalnyy platyozh?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I want to change my card PIN",
+      "russian": "Я хочу поменять PIN-код карты.",
+      "transliteration": "Ya hocu pomenyat PIN-kod karty.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I reset when emotions spike.",
+      "russian": "Я сбрасываю обороты, когда эмоции накрывают.",
+      "transliteration": "Ya sbra...syvayu oboroty, kogda emocii nakryvayut.",
+      "category": "Balance",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I breathe, then I choose my next step.",
+      "russian": "Я дышу, и только потом выбираю следующий шаг.",
+      "transliteration": "Ya dyshu, i tolko potom vybiraю sleduyushchiy shag.",
+      "category": "Balance",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I keep my boundaries, even gently.",
+      "russian": "Я держу границы, мягко, но твердо.",
+      "transliteration": "Ya derzhu granicy, myagko, no tverdo.",
+      "category": "Balance",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I don’t chase every thought to the end.",
+      "russian": "Я не догоняю каждую мысль до конца.",
+      "transliteration": "Ya ne dogonyayu kazhduyu mysl do konca.",
+      "category": "Balance",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I check my energy, not just my plans.",
+      "russian": "Я сверяю энергию, а не только планы.",
+      "transliteration": "Ya sveryayu energiyu, a ne tolko plany.",
+      "category": "Balance",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I give my body a small kindness now.",
+      "russian": "Сейчас я сделаю маленькую доброту для тела.",
+      "transliteration": "Seichas ya sdelayu malen'kuyu dobrotu dlya tela.",
+      "category": "Balance",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I balance talking and listening in turns.",
+      "russian": "Я держу баланс, говорю и слушаю по очереди.",
+      "transliteration": "Ya derzhu balans, govoryu i slushayu po ocheredi.",
+      "category": "Balance",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Your text made me grin",
+      "russian": "Твоё сообщение заставило меня улыбнуться",
+      "transliteration": "TVYOye soobshcheniye zastavila menya uLYBnutsya",
+      "category": "Joy",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I love how calm feels right now",
+      "russian": "Мне нравится, как спокойно внутри сейчас",
+      "transliteration": "Mne nravitsya, kak spokoyno vnUTRI seychas",
+      "category": "Joy",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Even the slow day feels good",
+      "russian": "Даже медленный день приносит радость",
+      "transliteration": "DAzhe medlennyy den prinosit radost",
+      "category": "Joy",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I laughed out loud at that",
+      "russian": "Я рассмеялся вслух от этого",
+      "transliteration": "YA rassmeyaylsya vslukh ot Ehtogo",
+      "category": "Joy",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Morning air, instantly happier",
+      "russian": "Утренний воздух сразу поднимает настроение",
+      "transliteration": "Utrenniy voZDUKH srazu podnimayet nastroeniye",
+      "category": "Joy",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Shopping just turned into a win",
+      "russian": "Покупки сегодня реально удались, и я рад",
+      "transliteration": "PokUpki sevodnya realno uDAlis, i ya rad",
+      "category": "Joy",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "That playlist hits every perfect note",
+      "russian": "Этот плейлист попадает прямо в точку",
+      "transliteration": "ETot pleylIst popadayet pryamо v tochku",
+      "category": "Joy",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I hope, but I stay realistic.",
+      "russian": "Я надеюсь, но остаюсь реалистом.",
+      "transliteration": "Ya nadezhdus, no ostayus realistom.",
+      "category": "Hope",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I let hope arrive on its time.",
+      "russian": "Я позволяю надежде прийти в своё время.",
+      "transliteration": "Ya pozvolyayu nadezhde priyti v svoyo vremya.",
+      "category": "Hope",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Hope, I can handle this.",
+      "russian": "Надежда, я справлюсь.",
+      "transliteration": "Nadezhda, ya spravlyus.",
+      "category": "Hope",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I borrow courage from hope.",
+      "russian": "Я беру смелость у надежды.",
+      "transliteration": "Ya beru smelost u nadezhdy.",
+      "category": "Hope",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Hope makes room for rest too.",
+      "russian": "Надежда оставляет место и для отдыха.",
+      "transliteration": "Nadezhda ostavlyayet mesto i dlya otdykha.",
+      "category": "Hope",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Even my doubt needs a seat.",
+      "russian": "Моим сомнениям тоже нужно место.",
+      "transliteration": "Moyim somneniyam tozhe nuzhno mesto.",
+      "category": "Hope",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I choose one hopeful thought right now.",
+      "russian": "Я выбираю одну надежду прямо сейчас.",
+      "transliteration": "Ya vybirayu odnu nadezhdu pryam seychas.",
+      "category": "Hope",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Learn, then teach it to someone.",
+      "russian": "Учи, потом объясни это кому-то.",
+      "transliteration": "UChI, potOM obyASNI eto KOMu-to.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Fix one mistake, immediately. Then move.",
+      "russian": "Исправь одну ошибку сразу, и вперёд.",
+      "transliteration": "isPRAV odnu oshIBku sRAzu, i vPERYOD.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Build confidence through small wins today.",
+      "russian": "Укрепляй уверенность маленькими победами сегодня.",
+      "transliteration": "UkrepLYAY uverENNostʹ maLENʹkimi pobEDami segODnya.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Say it right, even if slowly.",
+      "russian": "Скажи правильно, пусть даже медленно.",
+      "transliteration": "skaZHИ praVILʹno, pustʹ dazhe medLENno.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Set a daily minimum, no drama.",
+      "russian": "Выбери ежедневный минимум, без драмы.",
+      "transliteration": "vyBYRi yezhedneVNYy MIniMUM, bez drAmy.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Clean up one thing, clear your mind.",
+      "russian": "Наведи порядок в одной вещи, и станет легче.",
+      "transliteration": "navEDI pORYadok v odNoy veshchi, i stanET legCHE.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Refuel your Russian with real conversations.",
+      "russian": "Питай русский настоящими разговорами.",
+      "transliteration": "pitaY rusSKiy nastoyashchImi razgovORami.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I try again, with kinder timing.",
+      "russian": "Ya popytayus snova, prosto mne nuzhno po myagche vremya.",
+      "transliteration": "Ya popytayus SNova, prosto mne nuzhno po MYAGSHE vremya.",
+      "category": "Growth",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Today I grow by asking why.",
+      "russian": "Segodnya ya rastu, kogda sprashivayu, pochemu tak.",
+      "transliteration": "Segodnya ya RASTU, kogda SPRAshivayu, POChemu tak.",
+      "category": "Growth",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I say it differently, and I learn.",
+      "russian": "Ya goworu po-drugomu, i ya uchus.",
+      "transliteration": "Ya GOWOru po-DROGomu, i ya UCHUS.",
+      "category": "Growth",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I make a guess, then confirm.",
+      "russian": "Ya skazh u predpolozhenie, potom proveryu.",
+      "transliteration": "Ya SKAzhu predpolozhenie, potOM proveryu.",
+      "category": "Growth",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I choose consistency over bursts.",
+      "russian": "Ya vybirayu postoyanstvo, a ne ryvki.",
+      "transliteration": "Ya VYbirayu postoyanstvo, a ne RYVki.",
+      "category": "Growth",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Even small wins change my confidence.",
+      "russian": "Daже malenkiye pobedy menyayut moyu uverennost.",
+      "transliteration": "Даже MAlenkiye poBEDY menyayut MOyu uverenNOST.",
+      "category": "Growth",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I practice when I feel resistance.",
+      "russian": "Ya treniruyus dazhe kogda ya chuvstvuyu soprotivleniye.",
+      "transliteration": "Ya treniRUyus daZhe kogda ya CHUvstvuyu soprotivleniye.",
+      "category": "Growth",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I lost my boarding pass, sorry.",
+      "russian": "Я потерял посадочный талон, извините.",
+      "transliteration": "Ya poteryal posadochnyy talon, izvinite.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Where do I show my passport?",
+      "russian": "Где показать паспорт, подскажите, пожалуйста?",
+      "transliteration": "Gde pokazat pasport, podskazhite, pozhaluysta?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Is there a restroom near here?",
+      "russian": "Туалет где-нибудь рядом есть?",
+      "transliteration": "Tualet gde-nibud ryadom est?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Can I check in here instead?",
+      "russian": "Можно тут зарегистрироваться вместо этого?",
+      "transliteration": "Mozhno tut zaregistrirovat'sya vmesto etogo?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Do I need to print anything?",
+      "russian": "Мне нужно что-то распечатать?",
+      "transliteration": "Mne nuzhno chto-to raspechatat'?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "What time is the final boarding?",
+      "russian": "Во сколько будет окончательная посадка?",
+      "transliteration": "Vo skol'ko budet okonchatel'naya posadka?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Can you confirm my flight number?",
+      "russian": "Вы можете подтвердить номер моего рейса?",
+      "transliteration": "Vy mozhete podtverdit' nomer moego reysa?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Thank you, I feel genuinely cared for.",
+      "russian": "Спасибо, я правда чувствую заботу.",
+      "transliteration": "SpaSIba, ya pravda chuvstvuyu zaBOtu.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I’m grateful for your clear guidance.",
+      "russian": "Я благодарен за твою понятную подсказку.",
+      "transliteration": "Ya blagodaREN za tvoyu ponyatnuyu podSKazku.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Thanks for making time for me.",
+      "russian": "Спасибо, что нашёл время для меня.",
+      "transliteration": "SpaSIba, chto naSHYol vremya dlya menYA.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Thank you for the gentle encouragement.",
+      "russian": "Спасибо за тёплые слова поддержки.",
+      "transliteration": "SpaSIba za TYoplye slova podDERzhki.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I really appreciate your honest effort.",
+      "russian": "Очень ценю твои старания, искренне.",
+      "transliteration": "Ochen' tsENyu tvoi saraNIya, ISkrenne.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "Thank you for remembering the details.",
+      "russian": "Спасибо, что помнишь важные детали.",
+      "transliteration": "SpaSIba, chto poMNIsh' vazhnye detaLI.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "That meant a lot to me.",
+      "russian": "Это очень много для меня значило.",
+      "transliteration": "Eto ochen' mnogo dlya menYA znachiLO.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-09T01:29:23.421099"
     }
   ],
-  "last_updated": "2026-12-08T04:39:19.341107"
+  "last_updated": "2026-12-09T01:29:23.421099"
 }
