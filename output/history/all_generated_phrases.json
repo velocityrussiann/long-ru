@@ -33643,7 +33643,399 @@
       "transliteration": "Eto ochen' mnogo dlya menYA znachiLO.",
       "category": "Gratitude",
       "generated_at": "2026-12-09T01:29:23.421099"
+    },
+    {
+      "english": "I make coffee after brushing teeth.",
+      "russian": "Я варю кофе после чистки зубов.",
+      "transliteration": "Ya VARYU kofe POSLE chistki ZUBOV.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "I take my dog for a walk.",
+      "russian": "Я вывожу собаку на прогулку.",
+      "transliteration": "Ya VYVOZHU sobaku na PROGULKU.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "I open the blinds, morning light.",
+      "russian": "Я открываю шторы, и свет в комнате.",
+      "transliteration": "Ya OTKRYVAYU shtory, i SVET v KOMNATE.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "I rinse my mug and reuse it.",
+      "russian": "Я споласкиваю кружку и пью из неё.",
+      "transliteration": "Ya SPOlASKIVayu KRUZHKU i PYU iz NEE.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "I eat yogurt before heading out.",
+      "russian": "Я ем йогурт перед тем как выйти.",
+      "transliteration": "Ya YEM yogURT perED tem kak VYITI.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "I check my bus app for delays.",
+      "russian": "Я смотрю в приложении, нет ли задержек.",
+      "transliteration": "Ya SMOTRYU v prilOzhenii, net li ZADERzhek.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "I text back quickly from my phone.",
+      "russian": "Я быстро отвечаю на сообщения с телефона.",
+      "transliteration": "Ya BYSTRO otveCHayu na soobSHeniya s TELEfona.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Can you call me in ten minutes?",
+      "russian": "Можешь позвонить мне через десять минут?",
+      "transliteration": "Mozhesh' pozvonit' mnye cherez desyat' minut?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Please text me the confirmation.",
+      "russian": "Пожалуйста, напиши мне подтверждение.",
+      "transliteration": "Pozhaluysta, napi shi mnye podtverzhdeniye.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "I just saw your missed call.",
+      "russian": "Я только что увидел твой пропущенный звонок.",
+      "transliteration": "Ya tol'ko chto uvidel tvoy prosushchenny zvonok.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Sorry, I'm driving right now.",
+      "russian": "Извини, я сейчас за рулем.",
+      "transliteration": "Izvini, ya сейchas za rul'еm.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Call me when you’re back online.",
+      "russian": "Позвони мне, когда будешь снова на связи.",
+      "transliteration": "Pozvoni mnye, kogda budesh' snova na svyazi.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Can we schedule a call for tomorrow?",
+      "russian": "Можем назначить звонок на завтра?",
+      "transliteration": "Mozhem naznachit' zvonok na zavtra?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Thanks, I got your voice message.",
+      "russian": "Спасибо, я получил твое голосовое сообщение.",
+      "transliteration": "Spasibo, ya poluchil tvoye golosovoye soobshcheniye.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Bring a small token, not too big",
+      "russian": "Принесите небольшой презент, не слишком большой",
+      "transliteration": "prinESite небольSHÓЙ prezEnt, ne slISHkom bolʹSHÓЙ",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Leave shoes at the door, please",
+      "russian": "Оставляйте обувь у двери, пожалуйста",
+      "transliteration": "ostavʹlyAYte obuVʹ u dVEri, pozHALUYSTa",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Wash hands before the holiday meal",
+      "russian": "Вымойте руки перед праздничной трапезой",
+      "transliteration": "vymoIte RUkI pered prazdnichnÓЙ трапEZOЙ",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Share water, tea, or something simple",
+      "russian": "Поделитесь водой или чаем, хоть немного",
+      "transliteration": "podelItesʹ vodÓY ili chaeM, hotʹ neMnoGO",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "During church, speak softly and listen",
+      "russian": "В храме говорите тихо и слушайте",
+      "transliteration": "v hRAME govORite TIHo i SLUSHayte",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Ask when families visit grandparents",
+      "russian": "Спросите, когда навещают бабушек и дедушек",
+      "transliteration": "sprOsite, kogdA naveShchayut babuSHek i deDUShek",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Join the singing, even quietly",
+      "russian": "Присоединяйтесь к песне, хотя бы тихо",
+      "transliteration": "prisOEdyenyaytesʹ k pESne, khotʹ by TIHo",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Bring awareness to your feet",
+      "russian": "Почувствуй, как стоят твои ноги.",
+      "transliteration": "POCHUVSTVUY, kak STOYAT TVOI NOGI.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Soften your inner grip right now",
+      "russian": "Отпусти внутреннее напряжение, просто сейчас.",
+      "transliteration": "OTPUS TI vnutrennee NAPRYAZHENIE, PROSTO SEICHAS.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Unfurl your shoulders, slow and easy",
+      "russian": "Разверни плечи мягко, медленно.",
+      "transliteration": "RAZVERNI PLECHI MYAGKO, MEDLENNO.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Let your gaze rest on one thing",
+      "russian": "Посмотри спокойно на одну точку.",
+      "transliteration": "POSMOTRI SPOKOINO na ODNU TOCHKU.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Hear your breath in the background",
+      "russian": "Услышь дыхание как фон, не анализируй.",
+      "transliteration": "USLYSH Dykhanie kak FON, ne ANALIZIRUY.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Notice sounds without chasing them",
+      "russian": "Слышишь звук, и пусть он проходит.",
+      "transliteration": "SYSHISH zvuk, i pust' on PROKHODIT.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Count slowly, then feel your body",
+      "russian": "Посчитай пять вдохов, и почувствуй тело.",
+      "transliteration": "POSCHITAY PЯT' VDOKHOV, i PPOCHUVSTVUY TELO.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Set small goals, hit them daily.",
+      "russian": "Ставь маленькие цели, достигай их каждый день.",
+      "transliteration": "Stav PRO-stye ma-LEN-kie TSe-ly, do-STI-gay ih kaZHDYy den’.",
+      "category": "Success",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Treat today like it matters.",
+      "russian": "Относись к сегодняшнему дню как к важному.",
+      "transliteration": "Ot-no-SIS’ k se-god-NYA-shne-mu dnyu kak k vazhnOMU.",
+      "category": "Success",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Be ready to start before motivation.",
+      "russian": "Будь готов начать раньше мотивации.",
+      "transliteration": "BuDY’ go-TOV na-CHAT’ raN’ she mo-ТИ-VA-tsii.",
+      "category": "Success",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Choose one priority, ignore the rest.",
+      "russian": "Выбери один приоритет и не отвлекайся.",
+      "transliteration": "Vy-be-RI odIN pri-o-RI-tet i ne ot-VLE-kaysya.",
+      "category": "Success",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Protect your energy like it’s gold.",
+      "russian": "Береги свою энергию, она бесценна.",
+      "transliteration": "BE-ri-svo-u enER-gi-yu, o-na beS-TSEN-na.",
+      "category": "Success",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Learn fast, adjust faster.",
+      "russian": "Учись быстро, меняйся быстрее.",
+      "transliteration": "U-chI-s’ by-STro, me-NY-ay-sya by-STree.",
+      "category": "Success",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Consistency wins when life gets messy.",
+      "russian": "Когда всё смешалось, решает регулярность.",
+      "transliteration": "KoGDA vsyo sme-SHA-LOS’, re-shA-et re-gu-LYAR-nost’.",
+      "category": "Success",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "I need a motivating playlist today",
+      "russian": "Мені потрібна сегодня мотивирующая плейлист",
+      "transliteration": "Mně PODROSTHNA segodnya motiviruyushchaya PLEYlist",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Can you teach me proper squats?",
+      "russian": "Можешь научить меня правильным приседаниям?",
+      "transliteration": "Mozheshʹ NAUCHITʹ menya PRAVILʹNYM prisedaniyam?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Stop, I feel pain not effort",
+      "russian": "Стоп, я чувствую боль, а не усилие",
+      "transliteration": "STOP, ya CHUVSTvuyu bol', a ne usilie",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Let’s work on my balance",
+      "russian": "Давай поработаем над моим балансом",
+      "transliteration": "Davay porabotaem NAD moim balanсом",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "I want a stronger grip",
+      "russian": "Я хочу более сильный хват",
+      "transliteration": "Ya HОCHU bolee SILʹNYI khvat",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Tell me when to rest",
+      "russian": "Скажи, когда мне отдыхать между подходами",
+      "transliteration": "SKAZHI, kogda mne otdykhat' mezhdu podkhodami",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "I’m sweating, so keep it real",
+      "russian": "Я потею, так что не приукрашивай",
+      "transliteration": "Ya POTEYu, tak chto ne PRIUKRASHIVAY",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "I share one thought, then pause.",
+      "russian": "Я делюсь одной мыслью, потом делаю паузу.",
+      "transliteration": "Ya delyus odnoi myslyu, potom delayu pauzu.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Today I turn doubt into fuel.",
+      "russian": "Сегодня я превращаю сомнения в топливо.",
+      "transliteration": "Segodnya ya prevrawayu somneniya v toplivo.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "I ask for help, calmly.",
+      "russian": "Я спокойно прошу помощи.",
+      "transliteration": "Ya spokoino proshu pomoshchi.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Let kindness lead my words.",
+      "russian": "Пусть доброта ведет мои слова.",
+      "transliteration": "Pust dobrota vedet moi slova.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "I stop comparing, I start creating.",
+      "russian": "Я перестаю сравнивать себя, начинаю создавать.",
+      "transliteration": "Ya perestayu sravnivatsya sebya, nachinayu sozdavat'.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Small progress, real momentum today.",
+      "russian": "Небольшой прогресс дает настоящий разгон сегодня.",
+      "transliteration": "Nebolshoi progress dayet nastoyashchii razgon segodnya.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "I read one page with curiosity.",
+      "russian": "Я читаю одну страницу с интересом.",
+      "transliteration": "Ya chitayu odnu stranu s interesom.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "I make room for what is.",
+      "russian": "Я даю место тому, что есть.",
+      "transliteration": "Ya DAYu MESTO tomu, CHTO yEST.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "My pace is enough for today.",
+      "russian": "Моей скорости достаточно сегодня.",
+      "transliteration": "Moy SKORosti dostATOCHno segodnya.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "I let my mind drift to calm.",
+      "russian": "Я отпускаю мысли в спокойствие.",
+      "transliteration": "Ya OTPUSkay MYSLi v SPOKoystvie.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "Even this moment can be kind.",
+      "russian": "И этот момент может быть добрым.",
+      "transliteration": "I Ehtot MOMent MOZHet byt DObrym.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "I soften my jaw, release tension.",
+      "russian": "Я расслабляю челюсть и отпускаю напряжение.",
+      "transliteration": "Ya rasSLAblyayu cheLYUST' i otpUSkay napryazhenie",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "I stop rushing, I start listening.",
+      "russian": "Я перестаю спешить, начинаю слушать.",
+      "transliteration": "Ya perestayu SPeshit', nachiNAyu SLUSHat'.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "I choose respect over self-attack.",
+      "russian": "Я выбираю уважение вместо самокритики.",
+      "transliteration": "Ya vyBIrayu uvazheNIE vmesto samokRItiKi.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-10T05:59:01.777886"
     }
   ],
-  "last_updated": "2026-12-09T01:29:23.421099"
+  "last_updated": "2026-12-10T05:59:01.777886"
 }
