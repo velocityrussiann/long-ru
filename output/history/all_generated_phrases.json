@@ -34035,7 +34035,399 @@
       "transliteration": "Ya vyBIrayu uvazheNIE vmesto samokRItiKi.",
       "category": "Inner Peace",
       "generated_at": "2026-12-10T05:59:01.777886"
+    },
+    {
+      "english": "I m home, come in please.",
+      "russian": "Я дома, заходи, пожалуйста.",
+      "transliteration": "Ya ДОМА, заходи, POZhALUYSTA.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Let s make breakfast together.",
+      "russian": "Давай приготовим завтрак вместе.",
+      "transliteration": "DavaY PRIGOTOVIM ZAVTRAK vmeste.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Who does bedtime tonight?",
+      "russian": "Кто укладывает детей спать сегодня?",
+      "transliteration": "КТО ukladyvaet DЕТЕЙ спать segodnya?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Can you bring my keys?",
+      "russian": "Можешь принести мои ключи?",
+      "transliteration": "МОЖешь prinesTi moi KLYUCHI?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "The kids are playing nicely.",
+      "russian": "Дети сейчас играют спокойно.",
+      "transliteration": "DЕTI сейЧАС игРают спOKOYno.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "I ll start dinner in an hour.",
+      "russian": "Я начну готовить ужин через час.",
+      "transliteration": "Ya NAChnu gotovit uZhin CHERez chas.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "We should call Dad back later.",
+      "russian": "Надо перезвонить папе позже.",
+      "transliteration": "Nado pereZvonit PAPe poZZhe.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Where do I register, please?",
+      "russian": "Где мне зарегистрироваться, пожалуйста?",
+      "transliteration": "Gde mne zaregistrirovat'sya, pozhaluysta?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Can I get a non-smoking floor?",
+      "russian": "Можно некурящий этаж, пожалуйста?",
+      "transliteration": "Mozhno nekurящий etazh, pozhaluysta?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "What time is breakfast on weekends?",
+      "russian": "Во сколько завтрак по выходным?",
+      "transliteration": "Vo skol'ko zavtrak po vykhodnym?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Is there a mini fridge in rooms?",
+      "russian": "Есть ли мини-холодильник в номере?",
+      "transliteration": "Yest' li mini-kholodil'nik v nomere?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Can I request extra pillows, please?",
+      "russian": "Можно мне ещё подушки, пожалуйста?",
+      "transliteration": "Mozhno mne yeshchyo podushki, pozhaluysta?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "How late is reception open?",
+      "russian": "До скольких работает ресепшн?",
+      "transliteration": "Do skol'kikh rabotayet resepshn?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Do you have an accessible room?",
+      "russian": "У вас есть номер для людей с инвалидностью?",
+      "transliteration": "U vas yest' nomer dlya lyudey s invalidnost'yu?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Keep calm, keep listening.",
+      "russian": "Сохраняй спокойствие, продолжай слушать.",
+      "transliteration": "Sohranyay spokojstvie, prodolzhay slushat.",
+      "category": "Patience",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Answer after you feel ready.",
+      "russian": "Ответь, когда почувствуешь готовность.",
+      "transliteration": "Otvet, kogda pocustvuешь gotovnost.",
+      "category": "Patience",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Take one step, then breathe.",
+      "russian": "Сделай один шаг, а потом подыши.",
+      "transliteration": "Sdelay odin shag, a potom podyshi.",
+      "category": "Patience",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Slow down the anger.",
+      "russian": "Успокой злость, дай ей пройти.",
+      "transliteration": "Uspokay zlost, day ey proyti.",
+      "category": "Patience",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Your pace is your power.",
+      "russian": "Твой темп это твоя сила.",
+      "transliteration": "Tvoy temp eto tvoya sila.",
+      "category": "Patience",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Keep going, even imperfectly.",
+      "russian": "Продолжай, даже если получается не идеально.",
+      "transliteration": "Prodolzhay, dazhe yesli poluchaetsya ne idealno.",
+      "category": "Patience",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Pause, then try a softer approach.",
+      "russian": "Сначала сделай паузу, потом попробуй мягче.",
+      "transliteration": "Snachala sdelyay pauzu, potom poprobuy myagche.",
+      "category": "Patience",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Do you have student discounts?",
+      "russian": "У вас есть скидка для студентов?",
+      "transliteration": "U vas yest skidka dlya studentov?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Any ongoing promos for this week?",
+      "russian": "Есть ли сейчас акции на этой неделе?",
+      "transliteration": "Yest li сейchas aktsii na etoy nedele?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "How much does this cost per kg?",
+      "russian": "Сколько это стоит за килограмм?",
+      "transliteration": "Skolko eto stoit za kilogramm?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Is there a cheaper option, maybe?",
+      "russian": "Можно подешевле, пожалуйста?",
+      "transliteration": "Mozhno podeshevle, pozhaluysta?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Do you have a set menu price?",
+      "russian": "Есть ли цена за комплект?",
+      "transliteration": "Yest li tsena za komplekt?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Can I pay in installments?",
+      "russian": "Можно платить в рассрочку?",
+      "transliteration": "Mozhno platit v rassrochku?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Is VAT included in the receipt?",
+      "russian": "НДС включен в чек?",
+      "transliteration": "NDS vklyuchen v chek?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "My friend, you're my safe place.",
+      "russian": "Мой друг, ты для меня безопасное место.",
+      "transliteration": "Moy drug, ty dlya menya bezopasnoye mesto.",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "We celebrate birthdays like it matters.",
+      "russian": "Мы отмечаем дни рождения так, будто это важно.",
+      "transliteration": "My otmechayem dni rozhdeniya tak, budto eto vazhno.",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Thank you for checking on me.",
+      "russian": "Спасибо, что ты меня проверяешь, как я там.",
+      "transliteration": "Spasibo, chto ty menya proveryayesh, kak ya tam.",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "You call me out, gently.",
+      "russian": "Ты мягко меня останавливаешь, когда я перегибаю.",
+      "transliteration": "Ty myagko menya ostanavlivayesh, kogda ya peregibayu.",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "We laugh, even after hard talks.",
+      "russian": "Мы смеемся даже после тяжелых разговоров.",
+      "transliteration": "My smeyemsya dazhe posle tyazhelykh razgovorov.",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "You send voice notes to comfort.",
+      "russian": "Ты присылаешь голосовые, чтобы меня поддержать.",
+      "transliteration": "Ty prisylayesh golosovyye, chtoby menya podderzhat.",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Your kindness shows in small things.",
+      "russian": "Твоя доброта видна в мелочах.",
+      "transliteration": "Tvoya dobrota vidna v melochakh.",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Make art while waiting, not scrolling.",
+      "russian": "Создай что-то в ожидании, а не листай ленту.",
+      "transliteration": "SOZDAY chto-to v OZHIDANii, a ne LISTAY LENTU.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Use an overheard phrase as a spark.",
+      "russian": "Подслушай фразу, и она станет твоей искрой.",
+      "transliteration": "PODSLUSHAY FRAZU, i ona STANET tvoyEY ISKROY.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Bring a notebook to everyday places.",
+      "russian": "Носи блокнот с собой, записывай на ходу.",
+      "transliteration": "НОSI blokNOT s sobOY, zapisYVAY na HODU.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Translate feelings into simple shapes.",
+      "russian": "Преобразуй чувства в простые формы.",
+      "transliteration": "PREOBRAZIY CHUVSTVA v PROSTYE FORMY.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Try a strict time limit, then go.",
+      "russian": "Поставь таймер на десять минут, и начинай.",
+      "transliteration": "POSTAVI TAYMER na DESYAT MINUT, i NADChinAY.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Write a scene from a stranger.",
+      "russian": "Напиши сцену глазами незнакомца.",
+      "transliteration": "NAPISHI STSENU glazAMI nezNAKOMtsa.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Start with a mistake, keep building.",
+      "russian": "Начни с ошибки, и строй дальше.",
+      "transliteration": "NACHNI s OShIBKI, i STROY dalshe.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "I can handle this, step by step",
+      "russian": "Я справлюсь, шаг за шагом.",
+      "transliteration": "Ya spravlyus, shag za shagom.",
+      "category": "Strength",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "My strength is showing up anyway",
+      "russian": "Моя сила в том, чтобы приходить снова.",
+      "transliteration": "Moya sila v tom, chtoby prikhodit snova.",
+      "category": "Strength",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "Even tired, I keep going",
+      "russian": "Даже устав, я продолжаю.",
+      "transliteration": "Dazhe ustav, ya prodolzhayu.",
+      "category": "Strength",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "I choose calm when it matters",
+      "russian": "Я выбираю спокойствие, когда важно.",
+      "transliteration": "Ya vybiraю spokoystvie, kogda vazhno.",
+      "category": "Strength",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "My no is honest, not angry",
+      "russian": "Моё нет честное, не злое.",
+      "transliteration": "Moyo net chestnoe, ne zloe.",
+      "category": "Strength",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "I protect my time like treasure",
+      "russian": "Я берегу своё время, как сокровище.",
+      "transliteration": "Ya beregu svoye vremya, kak sokrovishche.",
+      "category": "Strength",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "I speak clearly, then breathe",
+      "russian": "Я говорю ясно, потом дышу.",
+      "transliteration": "Ya govoryu yasno, potom dyshu.",
+      "category": "Strength",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "I watch stand-up and practice listening.",
+      "russian": "Я смотрю стендап и тренирую восприятие на слух.",
+      "transliteration": "Ya SMOTRYu STENdaP i TRE-niruyu vosPRIya-tiye na SLUH.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "I cook dinner with a friend.",
+      "russian": "Я готовлю ужин вместе с другом, это весело.",
+      "transliteration": "Ya GO-tovLYU UZHIN vmeste s druGOM, eto VE-se-lo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "On weekends, I try a new bakery.",
+      "russian": "По выходным я захожу в новую пекарню.",
+      "transliteration": "Po vyhOD-nym ya zaHOZHU v NO-vuyu pyeKARNyu.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "I play board games with coworkers.",
+      "russian": "Иногда после работы мы играем в настолки с коллегами.",
+      "transliteration": "InogDA posle raBO-ty my IG-raem v naSTOL-ki s kol-LE-ga-mi.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "I do watercolor portraits for fun.",
+      "russian": "Мне нравится рисовать акварельные портреты для души.",
+      "transliteration": "Mne nraVIT-sya RISo-vat' akvaREL-nyye POR-tre-ty dlya dUshi.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "I fix my bike, then celebrate rides.",
+      "russian": "Я чищу и ремонтирую велосипед, потом еду кататься.",
+      "transliteration": "Ya CHI-shu i re-MON-ti-ru-yu veloSI-pyed, potOM yeDU kaTAT-sya.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-11T07:50:39.029113"
+    },
+    {
+      "english": "I join Sunday run clubs.",
+      "russian": "По воскресеньям я бегаю вместе с беговым клубом.",
+      "transliteration": "Po vosKRE-seN'yam ya BE-gayu vmeste s BE-go-vym kluBOM.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-11T07:50:39.029113"
     }
   ],
-  "last_updated": "2026-12-10T05:59:01.777886"
+  "last_updated": "2026-12-11T07:50:39.029113"
 }
