@@ -35211,7 +35211,399 @@
       "transliteration": "Mne stydno, kak budto shcheki goryat.",
       "category": "Feelings & Emotions",
       "generated_at": "2026-12-13T06:06:38.717854"
+    },
+    {
+      "english": "You may be right, but let’s check.",
+      "russian": "Вы, возможно, правы, но давайте проверим.",
+      "transliteration": "Vy, vozmozhno, pravy, no davayte proverim.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "I’m convinced, let’s do it properly.",
+      "russian": "Я уверен, давайте сделаем это как надо.",
+      "transliteration": "Ya uveren, davayte sdelayem eto kak nado.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "I agree, and I’ll take the lead.",
+      "russian": "Да, согласен, я возьму инициативу.",
+      "transliteration": "Da, soglasen, ya voz'mu initsiativu.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "I’m not saying no, but I pause.",
+      "russian": "Я не говорю нет, но мне нужно подумать.",
+      "transliteration": "Ya ne govoryu net, no mne nuzhno podumat'.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Honestly, that’s a strong point.",
+      "russian": "Честно говоря, это сильный аргумент.",
+      "transliteration": "Chestno govorya, eto sil'nyy argument.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "I see your angle, still I disagree.",
+      "russian": "Я понимаю твою мысль, но я не согласен.",
+      "transliteration": "Ya ponimayu tvoyu mysl', no ya ne soglasen.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Yes, that fits me perfectly.",
+      "russian": "Да, мне это подходит идеально.",
+      "transliteration": "Da, mne eto podkhodit ideal'no.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Before speaking, check your tone",
+      "russian": "Прежде чем сказать, проверь тон",
+      "transliteration": "Prezhde chem skazat, prover ton",
+      "category": "Wisdom",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "You don’t need every answer now",
+      "russian": "Тебе не нужны все ответы сразу",
+      "transliteration": "Tebe ne nuzhny vse otvety srazu",
+      "category": "Wisdom",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Let kindness guide your next move",
+      "russian": "Пусть доброта ведет твой следующий шаг",
+      "transliteration": "Pust dobrota vedet tvoy sleduyushchiy shag",
+      "category": "Wisdom",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Choose truth over being right",
+      "russian": "Выбирай правду вместо того, чтобы быть правым",
+      "transliteration": "Vybiray pravdu vmesto togo, chtoby byt pravym",
+      "category": "Wisdom",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "When you’re angry, pause and breathe",
+      "russian": "Когда злишься, остановись и подыши",
+      "transliteration": "Kogda zlishsya, ostanovis i podyshi",
+      "category": "Wisdom",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Ask yourself, what am I avoiding?",
+      "russian": "Спроси себя, что я сейчас избегаю",
+      "transliteration": "Sprosi sebya, chto ya seychas izbegayu",
+      "category": "Wisdom",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Small decisions, big long-term effects",
+      "russian": "Маленькие решения, большие долгие последствия",
+      "transliteration": "Malenkie resheniya, bolshie dolgoiye posledstviya",
+      "category": "Wisdom",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "I’m choosing my next right move.",
+      "russian": "Я выбираю свой следующий правильный шаг,",
+      "transliteration": "Ya vybirayu svoy sleduyushchiy pravilnyy shag,",
+      "category": "Purpose",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "I want one clear win today.",
+      "russian": "Я хочу один понятный результат сегодня,",
+      "transliteration": "Ya khochu odin ponyatnyy rezultat segodnya,",
+      "category": "Purpose",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "I’ll make it simpler, then start.",
+      "russian": "Сделаю проще, а потом начну,",
+      "transliteration": "Sdelayu prosche, a potom nachnu,",
+      "category": "Purpose",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "I’m done guessing, I’ll decide.",
+      "russian": "Я устал гадать, я решаю",
+      "transliteration": "Ya ustal gdat', ya reshayu",
+      "category": "Purpose",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "My goal is steady, not flashy.",
+      "russian": "Моя цель, быть устойчивым, а не эффектным",
+      "transliteration": "Moya tsel, byt' ustoychivym, a ne effekt-nym",
+      "category": "Purpose",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "I aim to help, not impress.",
+      "russian": "Я стремлюсь помочь, а не впечатлить",
+      "transliteration": "Ya stremlyus pomoch', a ne vpechatlit'",
+      "category": "Purpose",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Today, I’m building trust with myself.",
+      "russian": "Сегодня я строю доверие к себе,",
+      "transliteration": "Segodnya ya stroyu doverie k sebe,",
+      "category": "Purpose",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Can we add a backup plan?",
+      "russian": "Можем добавить запасной план, на всякий случай?",
+      "transliteration": "Mozhno dobavit' zapasnoy plan, na vsyakiy sluchay?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Please schedule it for me.",
+      "russian": "Пожалуйста, запиши это в расписание.",
+      "transliteration": "Pozhaluysta, zapishi eto v raspisanie.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Who should I copy on this?",
+      "russian": "Кого нужно поставить в копию, подскажи?",
+      "transliteration": "Kogo nuzhno postavit' v kopiyu, podskazhi?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Can we meet remotely instead?",
+      "russian": "Можем встретиться онлайн, вместо офиса?",
+      "transliteration": "Mozhem vstrechatsya onlayn, vmesto ofisa?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "I need this approved today.",
+      "russian": "Мне нужно, чтобы это утвердили сегодня.",
+      "transliteration": "Mne nuzhno, chtoby eto utverdili segodnya.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Could you share the contact details?",
+      "russian": "Сможешь дать контактные данные, пожалуйста?",
+      "transliteration": "Smozhesh' dat' kontaktnye dannye, pozhaluysta?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Let me know when it's ready.",
+      "russian": "Скажи, когда будет готово, пожалуйста.",
+      "transliteration": "Skazhi, kogda budet gotovo, pozhaluysta.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "What’s the fresh batch right now?",
+      "russian": "Что у вас сейчас свежее, только испекли?",
+      "transliteration": "Chto u vas сейchas svezhee, tolko iсpekли?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Can I order a latte art?",
+      "russian": "Можно латте с рисунком, пожалуйста?",
+      "transliteration": "Mozhno latte s risunkom, pozhaluysta?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Do you have a kids hot chocolate?",
+      "russian": "Есть горячий шоколад для детей?",
+      "transliteration": "Yest' goryachiy shokolad dlya detey?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "I’ll take a savory breakfast pastry.",
+      "russian": "Мне возьмите несладкую выпечку на завтрак, пожалуйста.",
+      "transliteration": "Mne voz'mite nesladkuyu vypechku na zavtrak, pozhaluysta.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Is the cheese braid any good?",
+      "russian": "Косичка с сыром, она вкусная?",
+      "transliteration": "Kosichka s sirom, ona vkusnaya?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Could I get it with extra cinnamon?",
+      "russian": "Можно побольше корицы, пожалуйста?",
+      "transliteration": "Mozhno pobol'she koritsy, pozhaluysta?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Do you serve breakfast sandwiches here?",
+      "russian": "Вы делаете бутерброды на завтрак?",
+      "transliteration": "Vy delayete buterbrody na zavtrak?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "I trust myself to handle this.",
+      "russian": "Я доверяю себе, я справлюсь.",
+      "transliteration": "Ya doveryayu sebe, ya spravlyus'.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "I can be unsure and still lead.",
+      "russian": "Я могу сомневаться и всё равно вести.",
+      "transliteration": "Ya mogu somnevatsya i vsyo ravno vesti.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "My confidence grows with each try.",
+      "russian": "Моя уверенность растёт с каждой попыткой.",
+      "transliteration": "Moya uveren nost' rastet s kazhdoi popytkoi.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "I speak up, even if shaky.",
+      "russian": "Я говорю смело, даже если дрожу.",
+      "transliteration": "Ya govoryu smelo, dazhe esli drozhu.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "I choose calm over rushing answers.",
+      "russian": "Я выбираю спокойствие вместо спешки с ответами.",
+      "transliteration": "Ya vybiraю spokoystviye vmesto speshki s otvetami.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "I deserve respect, starting now.",
+      "russian": "Я заслуживаю уважения, прямо сейчас.",
+      "transliteration": "Ya zasluzhivayu uvazheniya, pryam seychas.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "I’m allowed to take up time.",
+      "russian": "Мне можно тратить своё время.",
+      "transliteration": "Mne mozhno tratit' svoё vremya.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Stop, breathe, then check surroundings",
+      "russian": "Стоп, дыши, затем осмотрись вокруг",
+      "transliteration": "Stop, diSHI, zatem osmotris vokrug",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Do you feel dizzy right now?",
+      "russian": "Тебе сейчас не кружится голова?",
+      "transliteration": "Tebe сейchas ne kruzhitsya golova?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Are you bleeding, yes or no?",
+      "russian": "У тебя сейчас есть кровотечение, да или нет?",
+      "transliteration": "U tebya сейchas est krovoTechEnie, da ili net?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Press the wound firmly with cloth",
+      "russian": "Плотно прижми рану чистой тканью",
+      "transliteration": "Plotno prizhmi ranu chistoy tkanyyu",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Keep pressure steady, don’t lift it",
+      "russian": "Давление держи постоянно, не убирай",
+      "transliteration": "Davlenie derzhi postoyanno, ne ubiray",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Any burn, and is skin blistered?",
+      "russian": "Есть ожог, и есть ли пузыри на коже?",
+      "transliteration": "Est' ozhog, i est' li puzyri na kozhe?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Cool the burn with cool water",
+      "russian": "Охлади ожог прохладной водой",
+      "transliteration": "Okhladi ozhog prokhladnoy vodoy",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "I brought you an extra cup.",
+      "russian": "Ya prines y tebe eshche odnu chashku.",
+      "transliteration": "Ya prines y TEbe eshche odnu CHASHku.",
+      "category": "Kindness",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Take care, I mean it.",
+      "russian": "Beregisi, ya v samom dele.",
+      "transliteration": "BEREgis i, ya v SAMom dele.",
+      "category": "Kindness",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "I can lower my voice for you.",
+      "russian": "Ya mog by govorit tishe, esli ty hoc hesh.",
+      "transliteration": "Ya mog BY goVORit TIShe, esli ty hoCHesh.",
+      "category": "Kindness",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Let me restock your water.",
+      "russian": "Dava y dolyu vody tebe, ok?",
+      "transliteration": "DAva y dolyu VODY tebe, ok?",
+      "category": "Kindness",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "I like your calm energy today.",
+      "russian": "Mne nravitsya tvoya spokoynaya energiya segodnya.",
+      "transliteration": "Mne nravitsya tvoya SPOKOYnaya ENerGIya segodnya.",
+      "category": "Kindness",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "Want a warm drink, seriously?",
+      "russian": "Ty khosh chayu ili kofe, po-nastoyashchemu?",
+      "transliteration": "Ty HOSH chayu ili KOFE, po-nastoYaSHemu?",
+      "category": "Kindness",
+      "generated_at": "2026-12-14T05:56:05.428770"
+    },
+    {
+      "english": "I’ll wait, no rush at all.",
+      "russian": "Ya podozhdu, voobshche bez speshki.",
+      "transliteration": "Ya podozhdu, VOobshche bez SPESHki.",
+      "category": "Kindness",
+      "generated_at": "2026-12-14T05:56:05.428770"
     }
   ],
-  "last_updated": "2026-12-13T06:06:38.717854"
+  "last_updated": "2026-12-14T05:56:05.428770"
 }
