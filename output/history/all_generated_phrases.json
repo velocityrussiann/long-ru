@@ -35995,7 +35995,399 @@
       "transliteration": "Ya doveryayu svoemu delu, i nadezhda prikhodit ryadom.",
       "category": "Hope",
       "generated_at": "2026-12-15T12:15:00.731424"
+    },
+    {
+      "english": "What fees apply to international cards?",
+      "russian": "Какие комиссии бывают для международных карт?",
+      "transliteration": "Kakie KOMISSii byvayut dlya mezhdunarodnykh kart?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Can I change my billing address?",
+      "russian": "Могу ли я изменить адрес для счетов?",
+      "transliteration": "Mogu li ya izmenit ADRES dlya SCHETov?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "I want to close this account today.",
+      "russian": "Хочу закрыть этот счет сегодня.",
+      "transliteration": "Khochu zakryt' etot SCHET segodnya.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Is there a way to waive fees?",
+      "russian": "Есть ли способ не платить комиссии?",
+      "transliteration": "Yest' li SPOSob ne platyat' KOMISSii?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Can you explain my bank fees?",
+      "russian": "Можете объяснить мои банковские комиссии?",
+      "transliteration": "Mozhete obYASnit' moi bankovskie KOMISSii?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "How do I add a joint holder?",
+      "russian": "Как добавить совместного держателя карты?",
+      "transliteration": "Kak dobavit' sovmestnogo DERZHATELYA karty?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Do you support instant transfers here?",
+      "russian": "У вас есть мгновенные переводы?",
+      "transliteration": "U vas yest' mgnovennye perevody?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "How do I grow today?",
+      "russian": "Как мне вырасти сегодня?",
+      "transliteration": "Kak mnye vy'rasti segodnya?",
+      "category": "Growth",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "I move forward, even tired.",
+      "russian": "Я иду вперёд, даже когда устал.",
+      "transliteration": "Ya idu vperyod, dazhe kogda ustal.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Small practice, big momentum.",
+      "russian": "Немного практики, и появляется темп.",
+      "transliteration": "Nemnogo praktiki, i poyavlyaetsya temp.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "I grow by doing the next thing.",
+      "russian": "Я расту, когда делаю следующий шаг.",
+      "transliteration": "Ya rastu, kogda delayu sleduyushchiy shag.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Tell me what to improve.",
+      "russian": "Скажи, что можно улучшить.",
+      "transliteration": "Skazhi, chto mozhno uluchshit.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "I stop, breathe, then try again.",
+      "russian": "Я остановлюсь, переведу дух, и снова попробую.",
+      "transliteration": "Ya ostanovlyus', perevedu dukh, i snova popyruyu.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "I accept the learning curve.",
+      "russian": "Я принимаю эту кривую обучения.",
+      "transliteration": "Ya prinimayu etu krivuyu obucheniya.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Bring a small gift, not too fancy.",
+      "russian": "Privezit' malenkij podarok, ne sil'no pretencioznyj.",
+      "transliteration": "Privezti MALEN'KIJ podarok, ne sil'no pretencioznyj.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "After the meal, help clear plates.",
+      "russian": "Posle edy pomogi ubirat' tarelki.",
+      "transliteration": "Posle EDY poMOGI ubirat' tarelki.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Is there a coat hook here?",
+      "russian": "Kuda zdes' poveshat' pal'to, na veshalku?",
+      "transliteration": "Kuda zdes' poveshat' pal'to, NA veshalku?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "We keep hands folded during formal toasts.",
+      "russian": "Pri oficceal'nyh toSta hodyat' smotret' skvoz'lyu, ruki slozheny.",
+      "transliteration": "Pri oficial'nyh TOsTah ruki slozheny.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Say sorry first if you’re late.",
+      "russian": "Esli opazdali, snachala skazhite pro izvineniya.",
+      "transliteration": "Esli opAZDALI, snachala skAzhite pro IZVineniya.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "We bless bread before sharing it.",
+      "russian": "My blagoslovlyajem hleb pered tem, kak delen' na kuski.",
+      "transliteration": "MY blagoslOVlyajem HLEB pered tem, kak DELit' na kuski.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Ask what’s homemade, and why.",
+      "russian": "Sprashivajte, chto zdorovo domashnee i pochemu.",
+      "transliteration": "SPRAshivaite, chto ZDOROvo domashnee i pochemu.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Track results, not just effort.",
+      "russian": "Отслеживай результаты, а не только усилия.",
+      "transliteration": "otslezhivay rezultaty, a ne tolko usiliya",
+      "category": "Success",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Ask, what would a winner do?",
+      "russian": "Спроси себя, что сделал бы победитель.",
+      "transliteration": "sprasi sebya, chto sdelal by pobeditel",
+      "category": "Success",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Say it clearly, then start.",
+      "russian": "Скажи вслух цель, и начни прямо сейчас.",
+      "transliteration": "skazhi vslukh cel, i nachni pryamo sejchas",
+      "category": "Success",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Make it measurable, then adjust.",
+      "russian": "Сделай это измеримым, потом корректируй шаги.",
+      "transliteration": "sdelay eto izmerimym, potom korrektiruy shagi",
+      "category": "Success",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Protect focus with one-tab rules.",
+      "russian": "Сохраняй фокус, оставь одну задачу и один экран.",
+      "transliteration": "sohranyay fokus, ostav odnu zadachu i odin ekran",
+      "category": "Success",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Turn doubt into a small experiment.",
+      "russian": "Преврати сомнения в маленький эксперимент.",
+      "transliteration": "prevrati somneniya v malenkiy eksperiment",
+      "category": "Success",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Do the boring part first, win.",
+      "russian": "Сделай скучную часть первой, и станет легче.",
+      "transliteration": "sdelay skuchnuyu chast pervoy, i stane legche",
+      "category": "Success",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "I got your message, thank you!",
+      "russian": "Я получил ваше сообщение, спасибо!",
+      "transliteration": "Ya poluchil vashe soobshchenie, SPASIBO!",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "I’m stuck, please call me later.",
+      "russian": "Я застрял, позвоните мне позже, пожалуйста.",
+      "transliteration": "Ya zastryal, POZVONITE mne pozzhe, pozhaluysta.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Sorry, I’m on another call.",
+      "russian": "Извините, я сейчас на другом звонке.",
+      "transliteration": "Izvinite, ya сейчAS na drugom zvonke.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Can you confirm you received this?",
+      "russian": "Можете подтвердить, что вы это получили?",
+      "transliteration": "Mozhete podtverdit, chto vy eto poluchili?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "I’ll call you back in a minute.",
+      "russian": "Я перезвоню вам через минуту.",
+      "transliteration": "Ya perezvonyu vam cherez MINUTU.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Text me your available times.",
+      "russian": "Напишите мне, когда вам удобно.",
+      "transliteration": "NapisHite mne, kogda vam UDOBNO.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "I’m calling from a new phone.",
+      "russian": "Я звоню с нового телефона.",
+      "transliteration": "Ya zvonYu s novogo TELEFONA.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Relax your eyes, then look gently",
+      "russian": "Расслабь глаза, потом посмотри мягко",
+      "transliteration": "rasslab GLaza, potom posmotri MYAghko",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Unhurriedly feel your feet on the floor",
+      "russian": "Спокойно почувствуй опору под ногами",
+      "transliteration": "SPoKOYno pochuvstvUy oporu pod NOGami",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Soften your hands, like letting go",
+      "russian": "Смягчи ладони, как будто отпускаешь",
+      "transliteration": "SMYAghchi LADONi, kak budto otpUSkaesh'",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Notice your jaw again, with kindness",
+      "russian": "Проверь челюсть и отпусти напряжение",
+      "transliteration": "proVEr' chelyust' i otpUSti naPRyaZHEnie",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Let your gaze become slightly wider",
+      "russian": "Сделай взгляд чуть шире",
+      "transliteration": "sdELay vzglyad chUt' SHire",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Hear the smallest sound near you",
+      "russian": "Прислушайся к самому тихому звуку рядом",
+      "transliteration": "prisLUshaysya k samOMu TIhoMU zVUKu ryADom",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Feel one shoulder right now",
+      "russian": "Заметь одно плечо, почувствуй его",
+      "transliteration": "zaMEti odno pleCHO, pochuvstvUy yeGO",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "I make coffee, then answer texts",
+      "russian": "Я варю кофе, потом отвечаю на сообщения.",
+      "transliteration": "Ya varyu kofe, potom otvechayu na soobshcheniya.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "I take the elevator, not stairs",
+      "russian": "Я еду на лифте, а не по лестнице.",
+      "transliteration": "Ya yedu na lifte, a ne po lestnitse.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "I grab my jacket before heading out",
+      "russian": "Я хватаю куртку и выхожу.",
+      "transliteration": "Ya hvatayu kurtku i vyhozhu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "I check my mailbox for bills",
+      "russian": "Я заглядываю в почтовый ящик за счетами.",
+      "transliteration": "Ya zaglyadyvayu v pochtovyy yashchik za schetami.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "I quick-call my mom on breaks",
+      "russian": "На перерывах я быстро звоню маме.",
+      "transliteration": "Na pereryvakh ya bystro zvoNU mame.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "I keep water on my desk",
+      "russian": "Я держу воду на столе весь день.",
+      "transliteration": "Ya derzhu vodu na stole ves den'.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "I write a short to-do list",
+      "russian": "Я записываю короткий список дел.",
+      "transliteration": "Ya zapisyvayu korotkiy spisok del.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "I speak gently to my nerves.",
+      "russian": "Я говорю мягко моим нервам.",
+      "transliteration": "Ya govoryu myagko MOIM nervam.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Right now, I choose ease.",
+      "russian": "Прямо сейчас я выбираю лёгкость.",
+      "transliteration": "Pryamo сейCHAS ya vybiraYu lyogkost'.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "I unclench my hands, and breathe.",
+      "russian": "Я разжимаю ладони, и дышу.",
+      "transliteration": "Ya razzhimayu ladoNI, i DYSHU.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "Even my thoughts can wait.",
+      "russian": "Даже мои мысли могут подождать.",
+      "transliteration": "Dazhe moi MYSLI mogut podozhdat'.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "I let silence cool the noise.",
+      "russian": "Я позволяю тишине остудить шум.",
+      "transliteration": "Ya pozvolyayu TIshhine oStuDit' shum.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "I anchor in the present, calmly.",
+      "russian": "Я спокойно опираюсь на настоящее.",
+      "transliteration": "Ya spokoyno opirayus' na nastoyashcheye.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T07:30:35.843139"
+    },
+    {
+      "english": "My body can be safe here.",
+      "russian": "Моему телу спокойно и безопасно.",
+      "transliteration": "Moyemu teLU spokoyno i bezopasno.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T07:30:35.843139"
     }
   ],
-  "last_updated": "2026-12-15T12:15:00.731424"
+  "last_updated": "2026-12-16T07:30:35.843139"
 }
