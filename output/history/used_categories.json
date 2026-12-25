@@ -1415,7 +1415,39 @@
     {
       "category": "Love",
       "date": "2026-12-24"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Feelings & Emotions",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Kindness",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Confidence",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Wisdom",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Purpose",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-25"
     }
   ],
-  "last_updated": "2026-12-24T20:53:05.168010"
+  "last_updated": "2026-12-25T20:53:21.035344"
 }
