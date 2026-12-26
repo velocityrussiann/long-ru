@@ -40307,7 +40307,399 @@
       "transliteration": "Davay sdelayem, no medlenno i akuratno.",
       "category": "Agreeing & Disagreeing",
       "generated_at": "2026-12-25T20:53:21.001003"
+    },
+    {
+      "english": "Can I get a to-go box?",
+      "russian": "Можно мне взять с собой коробочку?",
+      "transliteration": "Mozhno mne vzyat s soboy korobočku?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Is there a cranberry pastry today?",
+      "russian": "А есть у вас сегодня клюквенная выпечка?",
+      "transliteration": "A est u vas segodnya klyukvennaya vypechka?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Do you have cinnamon rolls here?",
+      "russian": "У вас есть булочки с корицей?",
+      "transliteration": "U vas est bulchki s koritsey?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "I’ll take a blueberry muffin.",
+      "russian": "Тогда возьму маффин с черникой.",
+      "transliteration": "Togda vozmu maff s chernikoy.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Do you bake gluten-free muffins?",
+      "russian": "Вы печете кексы без глютена?",
+      "transliteration": "Vy pechete keks bez glyutena?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Could I try your sourdough toast?",
+      "russian": "Можно попробовать ваш тост на закваске?",
+      "transliteration": "Mozhno poprobovat vash tost na zakvaske?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Is the cheesecake rich, or light?",
+      "russian": "Чизкейк у вас насыщенный или полегче?",
+      "transliteration": "Chizkeyk u vas nasyschennyy ili polegche?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Make it a game, right now.",
+      "russian": "Sdelay eto igroy, pryamo seychas.",
+      "transliteration": "sdelay eto IGROY, pryamo seychAS",
+      "category": "Motivation",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Say it twice, then move on.",
+      "russian": "Skazhi eto dVazhdy, i posle pereydi dal'she.",
+      "transliteration": "skazhi eTO dVAzhdy, i posle pereydi dal'SHE",
+      "category": "Motivation",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Keep one phrase ready for chats.",
+      "russian": "Derzhi odnu gotovuyu frazu dlya razgovorov.",
+      "transliteration": "derzhi odNU GOtovuyu FRAzu dlya razGOvorov",
+      "category": "Motivation",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Use Russian for your next reply.",
+      "russian": "Otvechay sleduyushcheye slovo po-russki.",
+      "transliteration": "otVEchay sleDUyushchee slOvo po-RUSski",
+      "category": "Motivation",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Read one sign slowly, breathe.",
+      "russian": "Prochitay odin nadpis, medlenno, i dyshi.",
+      "transliteration": "prochITay odIN NADpis, medLENno, i dySHI",
+      "category": "Motivation",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Choose one verb and try it today.",
+      "russian": "Vyberi odin glagol, i poprobuy ego segodnya.",
+      "transliteration": "vyberi odIN GLAGol, i poPRObuy eGO seGOdnya",
+      "category": "Motivation",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "When stuck, ask, in Russian, gently.",
+      "russian": "Kogda neponyatno, sprosi po-russki, nenapryazhno.",
+      "transliteration": "kogDA neponYAtnO, sproSI po-RUSski, nenaPRYazhno",
+      "category": "Motivation",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Do you have trouble swallowing right now?",
+      "russian": "У вас сейчас тяжело глотать?",
+      "transliteration": "U vas seychas TYAZHELO glotat'?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Any severe headache, suddenly today?",
+      "russian": "У вас сегодня внезапная сильная головная боль?",
+      "transliteration": "U vas segodnya vnezapnaya SIL'NAYA golovnaya bol'?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Is there a sudden rash with fever?",
+      "russian": "У вас сыпь появилась внезапно и есть температура?",
+      "transliteration": "U vas SYPSH poyavilas' vnezapno i yest' temperatura?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Are you choking on something right now?",
+      "russian": "Вы сейчас давитесь, не можете вдохнуть?",
+      "transliteration": "Vy seychas DAVITES', ne mozhete vDohnut'?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Can you say your date of birth?",
+      "russian": "Назовите вашу дату рождения, пожалуйста.",
+      "transliteration": "Nazovite vaSHU dATU rozhdeniya, poZHALUysta.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Is your speech getting slurred?",
+      "russian": "Речь не стала спутанной или невнятной?",
+      "transliteration": "Rech' ne staLA spUTannoy ili nevYATnoy?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Do you have neck stiffness or confusion?",
+      "russian": "Есть скованность в шее или сильная растерянность?",
+      "transliteration": "Yest' skovanNOST' v sheye ili SIL'NAYA rasTERyannost'?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "I make space for both sides.",
+      "russian": "Я оставляю место обеим сторонам.",
+      "transliteration": "Ya ostavlyayu mesto obeim storonam.",
+      "category": "Balance",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "I check my feelings, then choose.",
+      "russian": "Я проверяю свои чувства, затем выбираю.",
+      "transliteration": "Ya proveryayu svoi chuvstva, zatem vybirayu.",
+      "category": "Balance",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "I slow my mind before acting.",
+      "russian": "Я замедляю голову перед действием.",
+      "transliteration": "Ya zamedlyayu golovu pered deystviem.",
+      "category": "Balance",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "I give myself a quiet reset.",
+      "russian": "Я даю себе тихую перезагрузку.",
+      "transliteration": "Ya dayu sebe tikhuu perezagruzku.",
+      "category": "Balance",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "I speak less, listen more today.",
+      "russian": "Сегодня я говорю меньше, слушаю больше.",
+      "transliteration": "Segodnya ya govoryu menshe, slushu bolshe.",
+      "category": "Balance",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "My attention stays balanced, not scattered.",
+      "russian": "Мое внимание уравновешено, не рассеяно.",
+      "transliteration": "Moe vnimanie uravnovesheno, ne rasseyano.",
+      "category": "Balance",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "I match my intensity to the moment.",
+      "russian": "Я подбираю интенсивность под момент.",
+      "transliteration": "Ya podbirayu intensivnost pod moment.",
+      "category": "Balance",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Could you confirm the meeting invite?",
+      "russian": "Можешь подтвердить приглашение на встречу?",
+      "transliteration": "Mozhesh PODTVERDIT' priglashenie na vstrechu?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "I need a quick status update.",
+      "russian": "Мне нужен короткий апдейт по статусу.",
+      "transliteration": "Mne nuzhen korotkiy apdeyt po STaTUSu.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Please send me the latest draft.",
+      "russian": "Пожалуйста, пришли мне последнюю версию черновика.",
+      "transliteration": "Pozhaluysta, priShli mne poslednyuyu VERSIyu chernovika.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "I will log my time for today.",
+      "russian": "Я внесу свое время за сегодня в систему.",
+      "transliteration": "Ya vnesu svoye VREMYa za seGODnya v SISTEmu.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Can you share the team calendar?",
+      "russian": "Можешь поделиться командным календарем?",
+      "transliteration": "Mozhesh podELIT'sya komandnym KALendarem?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Let s review risks before we ship.",
+      "russian": "Давай заранее проговорим риски перед отправкой.",
+      "transliteration": "Dayv zazaranEE progovorim RISki pered otpravkoy.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "I need to escalate this issue.",
+      "russian": "Мне нужно эскалировать эту проблему.",
+      "transliteration": "Mne nuZHno eskALirovat' etu PROblemu.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "I breathe, and hope stays with me",
+      "russian": "Я дышу, и надежда остается со мной,",
+      "transliteration": "Ya dyshu, i nadezhda ostayotsya so mnoy,",
+      "category": "Hope",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Hope says, take the next small step",
+      "russian": "Надежда говорит, сделай следующий маленький шаг,",
+      "transliteration": "Nadezhda govorit, sdelai sleduyushchiy malenkiy shag,",
+      "category": "Hope",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "I write down what I still believe",
+      "russian": "Я записываю, во что я все еще надеюсь,",
+      "transliteration": "Ya zapisyvayu, vo chto ya vse eshche nadeyus,",
+      "category": "Hope",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Hope helps me forgive myself today",
+      "russian": "Надежда помогает мне простить себя сегодня,",
+      "transliteration": "Nadezhda pomogaet mne prostit sebya segodnya,",
+      "category": "Hope",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Hope is calling, even softly",
+      "russian": "Надежда зовет, даже тихо,",
+      "transliteration": "Nadezhda zovet, dazhe tikho,",
+      "category": "Hope",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "I choose hope in my bedtime thoughts",
+      "russian": "Я выбираю надежду в своих вечерних мыслях,",
+      "transliteration": "Ya vybirayu nadezhdu v svoikh vechernikh myslyakh,",
+      "category": "Hope",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Hope makes room for joy, not just survival",
+      "russian": "Надежда оставляет место для радости,",
+      "transliteration": "Nadezhda ostavlyaet mesto dlya radosti,",
+      "category": "Hope",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Does this bus have Wi-Fi?",
+      "russian": "У этого автобуса есть Wi-Fi?",
+      "transliteration": "U etogo avtobusa est' VAY-fay?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Is it safe to leave my bag?",
+      "russian": "Безопасно ли оставлять сумку здесь?",
+      "transliteration": "Bezopasno li ostavlyat' sumku zdes'?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Where should I tap my phone?",
+      "russian": "Куда прикладывать телефон для оплаты?",
+      "transliteration": "Kuda prikladyvat' telefon dlya oplaty?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Which direction goes toward the river?",
+      "russian": "В какую сторону едет к реке?",
+      "transliteration": "V kakuyu storonu yedet k reke?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Can I get off before the stop?",
+      "russian": "Можно выйти раньше следующей остановки?",
+      "transliteration": "Mozhno vyiyti ran'she sleduyushchey ostanovki?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Do I need to scan my ticket again?",
+      "russian": "Нужно ли снова сканировать билет при выходе?",
+      "transliteration": "Nuzhno li snova skanirovat' bilet pri vykhode?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Is this line running today?",
+      "russian": "Эта линия сегодня работает?",
+      "transliteration": "Eta liniya segodnya rabotayet?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "I feel lighter, like exhale joy.",
+      "russian": "Я чувствую себя легче, как будто выдох радости.",
+      "transliteration": "Ya chuvstvuyu sebya legche, kak budto vydoH radosti.",
+      "category": "Joy",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "That song put sunshine in me.",
+      "russian": "Та песня наполнила меня солнцем.",
+      "transliteration": "Ta pesnya napolnila menya solntsem.",
+      "category": "Joy",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Walking out, my mood is rising.",
+      "russian": "Вышла на улицу, и настроение растет.",
+      "transliteration": "Vyshla na ulitsu, i nastroenie rastet.",
+      "category": "Joy",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "A message arrived, and I smiled.",
+      "russian": "Пришло сообщение, и я улыбнулась.",
+      "transliteration": "Prishlo soobshchenie, i ya ulybnulas'.",
+      "category": "Joy",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "I ate something cozy, and it helped.",
+      "russian": "Я поела что-то по-домашнему, и стало легче.",
+      "transliteration": "Ya poela chto-to po-domashnemu, i stalo legche.",
+      "category": "Joy",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "My shoulders dropped, calm came fast.",
+      "russian": "Плечи опустились, и спокойствие пришло сразу.",
+      "transliteration": "Plechi opustilis', i spokoystvie prishlo srazu.",
+      "category": "Joy",
+      "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "I got recognized, and it warmed me.",
+      "russian": "Меня заметили, и это очень согрело.",
+      "transliteration": "Meny zametili, i eto ochen' sogrelo.",
+      "category": "Joy",
+      "generated_at": "2026-12-26T19:44:19.324020"
     }
   ],
-  "last_updated": "2026-12-25T20:53:21.001003"
+  "last_updated": "2026-12-26T19:44:19.324020"
 }
