@@ -40699,7 +40699,399 @@
       "transliteration": "Meny zametili, i eto ochen' sogrelo.",
       "category": "Joy",
       "generated_at": "2026-12-26T19:44:19.324020"
+    },
+    {
+      "english": "Start with a five-minute reset.",
+      "russian": "Начни с пятиминутной перезагрузки,.",
+      "transliteration": "Nachni s pyatimunutnoy perezagruzki,.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Fix your posture, then keep going.",
+      "russian": "Выпрями спину, и продолжай дальше.",
+      "transliteration": "Vypryami spinu, i prodolzhay dalshe.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Choose one habit trigger today.",
+      "russian": "Выбери один триггер для привычки сегодня.",
+      "transliteration": "Vyberi odin trigger dlya privychki segodnya.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Practice saying one sentence bravely.",
+      "russian": "Тренируйся произнести одну фразу смело.",
+      "transliteration": "Treniruyus proiznesti odnu frazu smelo.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Turn procrastination into a timer sprint.",
+      "russian": "Преврати прокрастинацию в забег по таймеру.",
+      "transliteration": "Prevrati prokrastinatsiyu v zabege po taymeru.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Do the scary part first.",
+      "russian": "Сделай самое страшное в самом начале.",
+      "transliteration": "Sdelay samoe strashnoe v samom nachale.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Thank someone, then let it go.",
+      "russian": "Поблагодари кого-то, и отпусти это.",
+      "transliteration": "Poblagodari kogo-to, i otpusti eto.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Where is the security check?",
+      "russian": "Где находится пункт досмотра?",
+      "transliteration": "Gde nahoditsya punkt dosmotra?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Can I get help with bags?",
+      "russian": "Вы можете помочь мне с багажом?",
+      "transliteration": "Vy mozhete pomoch mne s bagazhom?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Which gate is my flight leaving from?",
+      "russian": "С какого гейта вылетает мой рейс?",
+      "transliteration": "S kakogo geita vyletayet moy reys?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Can I bring food through security?",
+      "russian": "Можно ли проносить еду через досмотр?",
+      "transliteration": "Mozhno li pronosit edu cherez dosmotr?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Do you have a quiet place to work?",
+      "russian": "Есть тихое место, чтобы поработать?",
+      "transliteration": "Yest tikhoe mesto, chtoby popabotat?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Where can I buy snacks nearby?",
+      "russian": "Где здесь купить перекус?",
+      "transliteration": "Gde zdes kupit perekus?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "How long is the transfer process?",
+      "russian": "Сколько занимает пересадка по времени?",
+      "transliteration": "Skolko zanimaet peresadka po vremeni?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Thanks for helping me sort it out.",
+      "russian": "Спасибо, что помогли мне во всем разобраться.",
+      "transliteration": "Spasibo, chto pomogli mne vo vseM razobratsya.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "I really appreciate your quick turnaround.",
+      "russian": "Очень ценю вашу быструю обратную связь и сроки.",
+      "transliteration": "Ochen tsenyu vashu bystruyu obratnuyu svyaz i sroki.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Thank you for the calm, steady help.",
+      "russian": "Спасибо за спокойную и надежную поддержку.",
+      "transliteration": "Spasibo za spokoynuyu i nadezhnuyu podderzhku.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "That kind message made my day.",
+      "russian": "Ваше теплое сообщение правда подняло мне настроение.",
+      "transliteration": "Vashe teploye soobshcheniye pravda podnyalo mne nastroeniye.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Thanks for going above and beyond.",
+      "russian": "Спасибо, что вы сделали больше, чем ожидалось.",
+      "transliteration": "Spasibo, chto vy sdelali bolshe, chem ozhidalos.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "I’m grateful you clarified the next steps.",
+      "russian": "Спасибо, что вы четко объяснили, что делать дальше.",
+      "transliteration": "Spasibo, chto vy CHETko obyasnili, chto delat dalshe.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Thanks for keeping it real with me.",
+      "russian": "Спасибо, что говорили прямо и по делу.",
+      "transliteration": "Spasibo, chto govorili PRYAMO i po delu.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "What’s the total cost after taxes?",
+      "russian": "Сколько будет всего с налогом?",
+      "transliteration": "Skolko budet vsegda s nalogom?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Are there member or loyalty discounts?",
+      "russian": "У вас есть скидки для постоянных клиентов?",
+      "transliteration": "U vas est' skidki dlya postoyannykh klientov?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Can I pay by card or cash?",
+      "russian": "Можно оплатить картой или наличными?",
+      "transliteration": "Mozhno oplatit' kartoy ili nalichnymi?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Do you take Apple Pay or Google Pay?",
+      "russian": "У вас принимают Apple Pay или Google Pay?",
+      "transliteration": "U vas prinimayut Apple Pay ili Google Pay?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Is there a multi-buy deal today?",
+      "russian": "Сегодня есть выгодная скидка при покупке нескольких?",
+      "transliteration": "Segodnya est' vygodnaya skidka pri pokupke neskol'kikh?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "How much is it in points value?",
+      "russian": "Сколько баллов это стоит, подскажите?",
+      "transliteration": "Skol'ko ballov eto stoit, podskazhite?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Can I use my coupon with this?",
+      "russian": "Этот купон можно применить к этой покупке?",
+      "transliteration": "Etot kupon mozhno primenit' k etoy pokupke?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "I can be gentle and strong.",
+      "russian": "Я могу быть мягким и сильным.",
+      "transliteration": "Ya mogu bytʹ myagkim i silʹnym.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "I stand up straight, no apology.",
+      "russian": "Я встаю ровно, без оправданий.",
+      "transliteration": "Ya vstay u rovno, bez opravdaniy.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "My focus is my power.",
+      "russian": "Моя сосредоточенность это моя сила.",
+      "transliteration": "Moya soso drechennostʹ eto moya sila.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "I tell the truth, even softly.",
+      "russian": "Я говорю правду, даже тихо.",
+      "transliteration": "Ya govoryu pravdu, dazhe tikho.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "One small win builds momentum.",
+      "russian": "Одна маленькая победа наращивает силу.",
+      "transliteration": "Odna malenʹkaya pobeda narashchivayet silu.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "I let go of what I can't.",
+      "russian": "Я отпускаю то, что мне не подвластно.",
+      "transliteration": "Ya otpuskayu to, chto mne ne podvlastno.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "I don't shrink in hard moments.",
+      "russian": "Я не сжимаюсь в трудные моменты.",
+      "transliteration": "Ya ne szhimayusʹ v trudnyye momenty.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Bring a flower to the host",
+      "russian": "Принесите цветок хозяйке, пожалуйста.",
+      "transliteration": "PRInesite TSVETOK khoZYayke, poZhaluysta.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "During holidays, share a short story",
+      "russian": "На празднике расскажите короткую историю из жизни.",
+      "transliteration": "na PRAZdnike rasskazHIte korOTkuyu IStoriyu iz ZHIZni.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Ask before taking photos today",
+      "russian": "Спросите разрешения, можно ли фотографировать.",
+      "transliteration": "SPROsite razreshENiya, mozhno LI fotoGRAfi rovat.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "In Russia, try to arrive on time",
+      "russian": "Старайтесь приходить вовремя, так принято.",
+      "transliteration": "staRAyt prikhODit VOvremya, tak priNYATo.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Compliment the homemade cake gently",
+      "russian": "Скажите, как вкусно пахнет ваш домашний пирог.",
+      "transliteration": "skAZHite, kak VUSno PAKnet vash domASHniy PIrog.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "At the table, keep your place calmly",
+      "russian": "Сидите на своём месте, пожалуйста.",
+      "transliteration": "SI dite na svoYom MESTe, poZhaluysta.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Offer to help with the dishes",
+      "russian": "Могу помочь с посудой, если нужно.",
+      "transliteration": "moGU pomoch s posuDOY, yesli nUzhno.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Let’s set milestones we can track",
+      "russian": "Давай поставим вехи, которые можно отслеживать.",
+      "transliteration": "DavaY postAvim vekhi, kOtorie mozhno otslezhivAt'.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "What’s your best-case scenario?",
+      "russian": "Какой у тебя лучший сценарий?",
+      "transliteration": "Kakoy u tebya luchshiy stsenariy?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "And what’s the worst case?",
+      "russian": "А если всё пойдёт хуже, что тогда?",
+      "transliteration": "A yesli vsyo poydyot khuzhe, chto togda?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Let’s draft a step-by-step route",
+      "russian": "Давай наметим маршрут по шагам.",
+      "transliteration": "DavaY namEtiim marshrut po shagAm.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "I want to clarify assumptions",
+      "russian": "Я хочу уточнить исходные предположения.",
+      "transliteration": "Ya khochu utochnit' iskhodnye predpolozheniya.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "What can we postpone safely?",
+      "russian": "Что можно спокойно отложить?",
+      "transliteration": "Chto mozhno spokoyno otlozhit'?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Let’s define the deliverables clearly",
+      "russian": "Давай чётко определим, что именно сдаём.",
+      "transliteration": "DavaY chEtko opredelim, chto imEnno sdAem.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Where is the hotel entrance?",
+      "russian": "Где вход в отель?",
+      "transliteration": "Gde vkhod v otel?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "I have a reservation under Alex",
+      "russian": "У меня бронь на Алекса.",
+      "transliteration": "U menya bron' na Aleksa.",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "How much is the parking fee?",
+      "russian": "Сколько стоит парковка?",
+      "transliteration": "Skol'ko stoit parkovka?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Is Wi-Fi free for guests?",
+      "russian": "Wi-Fi бесплатный для гостей?",
+      "transliteration": "Wi-Fi besplatnyi dlya gostei?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "What is the Wi-Fi password?",
+      "russian": "Какой пароль от Wi‑Fi?",
+      "transliteration": "Kakoi parol ot Wi-Fi?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Can I get a late checkout?",
+      "russian": "Можно продлить выезд, пожалуйста?",
+      "transliteration": "Mozhno prodlit' vyyezd, pozhaluysta?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-27T20:01:45.271260"
+    },
+    {
+      "english": "Do you have a safe in rooms?",
+      "russian": "В номере есть сейф?",
+      "transliteration": "V nomere est' seif?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-27T20:01:45.271260"
     }
   ],
-  "last_updated": "2026-12-26T19:44:19.324020"
+  "last_updated": "2026-12-27T20:01:45.271260"
 }
