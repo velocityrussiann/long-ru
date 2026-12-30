@@ -41875,7 +41875,399 @@
       "transliteration": "Esli ya ne prAv, ty govOrish pryamO",
       "category": "Friendship",
       "generated_at": "2026-12-29T21:57:49.527344"
+    },
+    {
+      "english": "Hi, I’m Alex, nice to meet you.",
+      "russian": "Привет, я Алекс, очень приятно познакомиться.",
+      "transliteration": "Privet, ya ALeks, ochen' priyatno poznakomit'sya.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Are you new to this place too?",
+      "russian": "Вы тоже здесь впервые, да?",
+      "transliteration": "Vy tozhe zdes' vpervye, da?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "How’s your day going, really?",
+      "russian": "Как реально проходит ваш день?",
+      "transliteration": "Kak real'no prokhodit vash den'?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Have we met at another event?",
+      "russian": "Мы не встречались на другом мероприятии?",
+      "transliteration": "My ne vstrechalis' na drugom meropriyatii?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Which way is the entrance here?",
+      "russian": "Скажите, пожалуйста, где здесь вход?",
+      "transliteration": "Skazhite, pozhaluysta, gde zdes' vhod?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Do you mind if I ask something?",
+      "russian": "Вы не против, если я задам вопрос?",
+      "transliteration": "Vy ne protiv, esli ya zadam vopros?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Let’s grab water before it starts.",
+      "russian": "Давайте возьмем воды, пока не началось.",
+      "transliteration": "Davayte voz'mem vody, poka ne nachalos'.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Can you set up the chairs?",
+      "russian": "Можешь расставить стулья?",
+      "transliteration": "Mozhesh rasstavit stulya?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Where do we keep the blankets?",
+      "russian": "Где у нас хранятся пледы?",
+      "transliteration": "Gde u nas khranyatsya pledy?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Let’s air out the apartment, please.",
+      "russian": "Давайте проветрим квартиру, пожалуйста.",
+      "transliteration": "DavaYte provetRim kvartiru, pozhaluysta.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "The baby is asleep upstairs.",
+      "russian": "Малыш сейчас спит наверху.",
+      "transliteration": "MalYsh seychas spit navErkhu.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "I’ll wash the dishes after lunch.",
+      "russian": "Я помою посуду после обеда.",
+      "transliteration": "Ya pOmoyu posudu posle obedA.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Who left the lights on?",
+      "russian": "Кто оставил свет включенным?",
+      "transliteration": "Kto ostavil svet vklyuchennym?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Our neighbors are moving next week.",
+      "russian": "Наши соседи переезжают на следующей неделе.",
+      "transliteration": "Nashi sosedi perezhaYut na sleduyushchey nedele.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "I start again with no shame",
+      "russian": "Я начинаю снова без стыда.",
+      "transliteration": "Ya nachinayu snova bez stydA.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "I let today be messy, and okay",
+      "russian": "Я позволяю дню быть немного хаотичным, и это нормально.",
+      "transliteration": "Ya pozvolyayu dnyu byt nemnogo khaOTichnym, i eto normalno.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "My joy is quiet, but real",
+      "russian": "Моя радость тихая, но настоящая.",
+      "transliteration": "Moya radost tikhaya, no nastoyashchaya.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "I choose peace over drama",
+      "russian": "Я выбираю спокойствие вместо драмы.",
+      "transliteration": "Ya vybirayu spokoystvie vmesto dramy.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "I drink water, I care for me",
+      "russian": "Я пью воду, и я о себе забочусь.",
+      "transliteration": "Ya pyu vodu, i ya o sebe zazbochUs.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "I speak kindly even under stress",
+      "russian": "Я говорю с собой мягко, даже когда напряжена.",
+      "transliteration": "Ya govoryu s soboy myAgko, dazhe kogda napryazhenA.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "I ask for help, it counts",
+      "russian": "Я прошу помощи, и это нормально.",
+      "transliteration": "Ya proshu pomoshchi, i eto normalno.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "I’ll start, even if awkward.",
+      "russian": "Ya nachnu, dazhe esli nelegko i stranno.",
+      "transliteration": "Ya nACHnu, dazhe esli nelegko i STRanno.",
+      "category": "Courage",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Tell me the truth, straight.",
+      "russian": "Skazhi mne pravdu prosto, bez obinoki.",
+      "transliteration": "SKazhi mne pravdu PROsto, bez OBinoki.",
+      "category": "Courage",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "I’ll speak up in the meeting.",
+      "russian": "YA progovoryu na soveshchanii, yesli nuzhno.",
+      "transliteration": "YA progovoryu na sovESHchanii, yesli nuZHno.",
+      "category": "Courage",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "No more hiding, I mean it.",
+      "russian": "Bolshe ne skryvayus, ya deistvitelno tak dumaю.",
+      "transliteration": "BOLshe ne SKYvayus, ya deistvitELno TAK dumayu.",
+      "category": "Courage",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "I can face it, just now.",
+      "russian": "Ya mogU s etim spravit'sya, seychas.",
+      "transliteration": "Ya mogU s ETim spravit'sya, SEychas.",
+      "category": "Courage",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "I’ll ask the question kindly.",
+      "russian": "YA sprashivu, po-dobromu, i bez obid.",
+      "transliteration": "YA sprashivu, PO-dobromu, i bez OBid.",
+      "category": "Courage",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "I’ll own my part, fully.",
+      "russian": "Ya voz'mu otvetstvennost za svoю chast', polnost'yu.",
+      "transliteration": "Ya voz'mU otvetstvennost' za svoYu CHast', poLNOst'yu.",
+      "category": "Courage",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Where’s the nearest entrance to the station?",
+      "russian": "Где ближайший вход на вокзал?",
+      "transliteration": "Gde blizhayshiy VKHOD na vakzal?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Is there a safe way across here?",
+      "russian": "Тут безопасно перейти?",
+      "transliteration": "Tut bezopasno pereyti?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "How do I get to platform two?",
+      "russian": "Как пройти на вторую платформу?",
+      "transliteration": "Kak proyti na vtoruyu platformu?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Which direction is Old Town from here?",
+      "russian": "В какую сторону отсюда Старый город?",
+      "transliteration": "V kakuyu storonu otsyuda Staryy gorod?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Can you show me on your map?",
+      "russian": "Можете отметить на карте, пожалуйста?",
+      "transliteration": "Mozhete otmetit na karte, pozhaluysta?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "How far is it to the next square?",
+      "russian": "Насколько далеко до следующей площади?",
+      "transliteration": "Naskolko daleko do sleduyushchey ploshchadi?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Should I follow this street straight?",
+      "russian": "Мне идти прямо по этой улице?",
+      "transliteration": "Mne idti pryam po etoy ulitse?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Are we expecting snow at all?",
+      "russian": "Ждут ли у вас снег вообще?",
+      "transliteration": "ZhduT li u vas sneg voobshche?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "It smells like rain, doesn’t it?",
+      "russian": "Пахнет дождем, правда?",
+      "transliteration": "Pakhnet dozhdem, pravda?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "That sunrise looks unreal today.",
+      "russian": "Такой восход сегодня нереальный.",
+      "transliteration": "Takoy voskhod segodnya nerealnyy.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "I’m seeing a rainbow, wow!",
+      "russian": "Смотри, радуга появилась!",
+      "transliteration": "Smotri, raduga poyavilas!",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Do you feel the evening breeze?",
+      "russian": "Чувствуешь вечерний ветер?",
+      "transliteration": "Chuvstvuesh vecherniy veter?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Traffic slows when it rains hard.",
+      "russian": "Когда ливень, все едут медленнее.",
+      "transliteration": "Kogda liven, vse edut medlennee.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Is the sun getting brighter now?",
+      "russian": "Солнце не стало ярче сейчас?",
+      "transliteration": "Solntse ne stalo yarchE seychas?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "I want to love you gently",
+      "russian": "Ya khochu lyubit tebia nezhno.",
+      "transliteration": "Ya khochu LYUBIT tebyA nezhno.",
+      "category": "Love",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Come close, I missed you",
+      "russian": "Priblizhaisya, ya tak соскучилась.",
+      "transliteration": "Priblizhaisya, ya TAK sosKuchilas'.",
+      "category": "Love",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Stay, I like our quiet nights",
+      "russian": "Ostan'sya, mne nravitsya nasha tishina vecherom.",
+      "transliteration": "Ostan'sya, mne nravitsya nasha TISHINA VECHERom.",
+      "category": "Love",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Tell me what you fear",
+      "russian": "Skazhi mne, chego ty boishsya.",
+      "transliteration": "SKAZhi mne, CHEVO ty BOishsya.",
+      "category": "Love",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "I’m choosing you with patience",
+      "russian": "Ya vybirayu tebya, so mnoi terpenie.",
+      "transliteration": "Ya vyBIRayu tebya, so mnoi TERpenie.",
+      "category": "Love",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Let’s make room for us",
+      "russian": "Da vmieste osvoim mesto dlya nas.",
+      "transliteration": "Da VMeste OSVOim mesto DLYA nas.",
+      "category": "Love",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Your care feels like sunlight",
+      "russian": "Tvoia zabota teplym solntsem zhivet vo mne.",
+      "transliteration": "Tvoia zabOta teplym solnTSEM zhiVYOT vo mne.",
+      "category": "Love",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Breathe, then do the next thing",
+      "russian": "Vzdohni, i sdelaj sleduyushchee delo",
+      "transliteration": "VZDOHNi, i sdelAJ sLeDUYUshchee DElo",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "I keep it going, one session",
+      "russian": "Ya prodolzhayu, odna praktika za raz",
+      "transliteration": "Ya proDOlzhayu, ODna PRAKTiKa za RAZ",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "Even today, I show up anyway",
+      "russian": "Dazhe segodnya ya vse ravno prihodyu",
+      "transliteration": "DAzhe seGODnya ya vse ravNO priHOzhu",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "I do it tired, not not at all",
+      "russian": "Ya delayu, kogda ustal, ne kogda nikak",
+      "transliteration": "Ya deLAYU, kogda usTAL, ne kogda nikAK",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "My goal is progress, not speed",
+      "russian": "Moya cel, eto rost, ne skorost",
+      "transliteration": "MOya tsEL, eTO rost, ne SKOrost",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "I can miss a day, then return",
+      "russian": "Esli propushchu den, vernus snova",
+      "transliteration": "EsLI proPUSHchu den, VERNus sNOva",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T21:41:35.071605"
+    },
+    {
+      "english": "I finish, even if it is messy",
+      "russian": "Ya dozhimayu do konca, k hotya by vse bylo neidealno",
+      "transliteration": "Ya doZHImAyu do KONtsa, kHOt'ya by vse BYlo neideAL'no",
+      "category": "Perseverance",
+      "generated_at": "2026-12-30T21:41:35.071605"
     }
   ],
-  "last_updated": "2026-12-29T21:57:49.527344"
+  "last_updated": "2026-12-30T21:41:35.071605"
 }
