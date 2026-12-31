@@ -1607,7 +1607,39 @@
     {
       "category": "Perseverance",
       "date": "2026-12-30"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Forgiveness",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Kindness",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Wisdom",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Feelings & Emotions",
+      "date": "2026-12-31"
     }
   ],
-  "last_updated": "2026-12-30T21:41:35.093449"
+  "last_updated": "2026-12-31T21:33:16.647266"
 }
