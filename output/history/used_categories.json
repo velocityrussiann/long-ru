@@ -1639,7 +1639,39 @@
     {
       "category": "Feelings & Emotions",
       "date": "2026-12-31"
+    },
+    {
+      "category": "Confidence",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Purpose",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Balance",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Hope",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2027-01-01"
     }
   ],
-  "last_updated": "2026-12-31T21:33:16.647266"
+  "last_updated": "2027-01-01T21:51:26.497172"
 }
